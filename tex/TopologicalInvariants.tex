@@ -30,7 +30,7 @@ Fibre Winding, the Open Charge and Monopole Questions,\\
 and Projective Chirality in Cosmochrony}
 \author{J\'er\^ome Beau\\
 \small Independent Researcher, France; jerome.beau@cosmochrony.org}
-\date{2026}
+\date{2026\\[2pt]\small Version 1.4}
 
 \begin{document}
   \maketitle
@@ -58,10 +58,10 @@ and Projective Chirality in Cosmochrony}
     This computation does not exclude magnetic monopoles: neither the choice of
     domain nor the reading of $\pi_2$ of this internal base as a classification
     of magnetic defects is derived, and the absence of monopoles remains open.
-    We further argue that parity violation arises from projective chirality:
-    a structural orientation dependence of admissibility under non-injective
-    projection, which selects one handedness of winding invariants over its
-    conjugate.
+    We define an orientation-dependent rate asymmetry as projective chirality.
+    Its occurrence, a physical parity or CP action on the winding configurations, and its
+    identification with weak chirality are not derived from non-injectivity or modal spectral windows.
+    Interpretively, topology can organize candidate sectors; it does not select their physical handedness.
     We distinguish rigorously between results established on the canonical
     model and open problems related to the full effective configuration
     space~$\Ceff$.
@@ -88,13 +88,13 @@ and Projective Chirality in Cosmochrony}
       Previous companion papers established:
       (i)~a proposal to read electric charge as a structural invariant of
       non-injective projection~\cite{Cosmochrony,Beau2026e};
-      (ii)~the dynamical mechanism linking mass and charge to a shared
-      relaxation budget under bounded-flux constraints~\cite{Beau2026e};
-      (iii)~the role of non-injective projection in generating $U(1)$ gauge
-      structure via the Hopf fibration of the projection
-      fiber~$\Pi \cong S^3$~\cite{Cosmochrony}.
+      (ii)~an interpretive model reading mass and charge as responses within an adopted
+      bounded constitutive model~\cite{Beau2026e};
+      (iii)~a supplied projection-fiber model $\Pi \cong S^3$ with its internal
+      Hopf $U(1)$ structure~\cite{Cosmochrony}.
 
-      These works address the \emph{mechanism} by which charge and mass emerge.
+      These works propose physical readings; neither a spacetime electromagnetic connection
+      nor its identification with the internal Hopf connection follows from non-injectivity alone.
       The present paper addresses a different question:
       \emph{what are the admissible topological classes of effective
       configurations, and what physical constraints do they impose?}
@@ -115,8 +115,7 @@ trivial, $\pi_2(S^2_{\mathrm{adm}}) = 0$; no exclusion of magnetic
 monopoles is derived from it
 (Sections~\ref{sec:canonical} and~\ref{sec:monopoles}).
 \item Parity violation can be interpreted as a manifestation of
-projective chirality: an orientation dependence of admissibility
-under the non-injective projection~$\Pi$
+a defined orientation dependence of supplied rates, with physical P/CP identification open
 (Section~\ref{sec:chirality}).
       \end{enumerate}
 
@@ -534,86 +533,55 @@ under the non-injective projection~$\Pi$
   \section{Projective Chirality and Parity Violation}
     \label{sec:chirality}
 
-    \subsection{Orientation of the winding invariant}
+    \subsection{Orientation and the physical symmetry question}
 
-      The winding number $w \in \mathbb{Z}$ carries a sign determined by the
-      orientation of the fiber phase relative to a reference direction.
-      In a parity-symmetric theory, configurations with $w$ and $-w$ would
-      be related by a mirror transformation and would have equal dynamical
-      weight.
+      The winding $w\in\mathbb Z$ has a sign in a fixed orientation convention.
+      Reversing this internal sign is a defined operation on the configurations.
+      Identifying it with physical charge conjugation, spatial parity, or CP requires a separate
+      action on the effective fields and their spacetime arguments; none is constructed here.
 
-    \subsection{Projective chirality}
-
-      In Cosmochrony, the projection $\Pi: \chi \to \chi_{\mathrm{eff}}$
-      is non-injective: multiple relational configurations project onto the
-      same effective description~\cite{Cosmochrony}.
-      This non-injectivity can be \emph{chiral}: the projection may
-      treat configurations with opposite orientations asymmetrically.
+    \subsection{Projective chirality as a defined rate asymmetry}
 
       \begin{definition}[Projective chirality]
         \label{def:chirality}
-        A projection is said to be projectively chiral if the stabilisation
-        rates satisfy
+        For supplied effective stabilisation rates on configurations with signed winding label $Q$,
+        call the rate assignment projectively chiral if
         \begin{equation}
           \label{eq:chiral}
-          \Gamma(Q) \neq \Gamma(-Q),
+          \Gamma(Q)\neq\Gamma(-Q),
         \end{equation}
-        where $\Gamma(Q)$ is the effective stabilisation rate for configurations
-        of topological charge~$Q$, and $-Q$ denotes the charge-conjugate
-        configuration.
+        where $-Q$ denotes the stipulated reversal of that label.
       \end{definition}
+      This defines a possible model property, not a result that the projection possesses it.
+      Non-injectivity alone supplies no rate inequality: the projection $(y,s)\mapsto y$ on
+      $Y\times\{+,-\}$ is non-injective and can have equal rates for the two signs.
+      An asymmetric assignment can be supplied, but a mechanism selecting it is missing.
+      Even then, physical P or CP violation needs the corresponding physical symmetry action.
 
-      When the projection is chiral, parity is violated:
-      mirror-related configurations are not equally admissible.
+    \subsection{What the spinorial comparison supplies}
 
-    \subsection{Structural mechanisms for chirality selection}
+      SpectralAdmissibility~\cite{Beau2026a1} compares effective-amplitude windows on specified
+      graphs and generating sets. On $2I$, the spin-$\tfrac12$ and spin-$\tfrac32$ restrictions tie.
+      These finite modal comparisons neither select a Lorentz chiral sector nor identify a weak current.
+      Spectral capacity does not select the groups of the chain~\cite{Beau2026a2}.
+      The central element $-I\in\mathrm{SU}(2)$ acts as minus the identity on both Weyl sectors.
+      Their rotation actions agree; their boost actions distinguish them~\cite{TongQFT}.
+      Thus the double cover $\mathrm{SU}(2)\to\mathrm{SO}(3)$ encodes the spinorial rotation sign,
+      not a choice between left- and right-handed Lorentz spinors.
 
-      Two mechanisms within the Cosmochrony framework produce structural
-      chirality.
+    \subsection{Relation to the observed $V{-}A$ structure}
 
-      \paragraph{Spinorial selection.}
-        The one-mode analysis of the spectral admissibility
-        programme~\cite{Beau2026a1} finds that the bounded-flux constraint
-        favours spinorial (spin-$\frac{1}{2}$) representations as the most
-        admissible along the chain $Q_8 \subset 2I \subset \mathrm{SU}(2)$;
-        the groups of the chain are not selected by spectral
-        capacity~\cite{Beau2026a2}.
-        Spinorial representations carry an intrinsic handedness through the
-        double-cover structure $\mathrm{SU}(2) \to \mathrm{SO}(3)$:
-        the central $\mathbb{Z}_2$ retained by binary covers is precisely
-        the element that distinguishes left- and right-handed spinors.
-
-      \paragraph{Non-injective projection.}
-        The non-injectivity of the projection creates a fiber degeneracy:
-        multiple $\chi$-configurations map to the same effective state.
-        The orientation of the winding within this fiber is not preserved
-        by a generic projection, so parity invariance is not automatic.
-        A chiral projection selects one orientation over its conjugate,
-        producing $\Gamma(Q) \neq \Gamma(-Q)$ without any explicit
-        parity-breaking term in the underlying admissibility structure.
-
-  \subsection{Relation to the observed $V{-}A$ structure}
-
-    The maximal parity violation observed in weak interactions,
-    most directly in the polarised beta decay of
-    ${}^{60}\mathrm{Co}$~\cite{Wu1957},
-    can be interpreted within this framework as the manifestation of a
-    maximally chiral projection in the $\mathrm{SU}(2)$ sector of~$\Pi$.
-
-    The spectral admissibility hierarchy provides the structural
-    mechanism: the bounded-flux filter selects specific spinorial sectors,
-    and the non-injectivity of the projection fixes the orientation.
-
-    \begin{remark}[Status of the $V{-}A$ identification]
-      \label{rem:VA}
-      This correspondence is currently qualitative.
-      A derivation of the \emph{maximal} chirality ($V{-}A$ rather than a
-      partial chiral bias) requires showing that the admissibility filter
-      selects a single chirality sector completely.
-      This is structurally plausible given the strict spinorial selection
-      established in the spectral programme, but the explicit identification
-      of weak-interaction sectors within Weil blocks remains open.
-    \end{remark}
+      The parity violation measured in polarised beta decay~\cite{Wu1957} motivates a physical
+      question; it is not derived by the internal sign convention above.
+      \begin{remark}[Status of the $V{-}A$ identification]
+        \label{rem:VA}
+        A projective interpretation of weak chirality remains a proposal.
+        It requires physical symmetry actions, a Lorentz spinor and a distinct weak representation,
+        and a mechanism or independently specified rate law selecting the observed current.
+        Neither Definition~\ref{def:chirality} nor the modal window comparison supplies these objects.
+        The occurrence of a bias, its identification with P or CP, and maximal $V{-}A$ selection
+        are distinct open claims; calling only the last one open does not establish the others.
+      \end{remark}
 
   \section{Unified Topological Picture}
   \label{sec:unified}
@@ -621,7 +589,7 @@ under the non-injective projection~$\Pi$
   The fiber winding and parity violation are read under a single principle:
   the physics of the effective description is determined by the
   topological invariants that the admissibility constraint renders
-  available, and by the orientation that the projection selects.
+  available, with an orientation bias only if an asymmetric rate assignment is supplied.
 
   \begin{center}
     \begin{tabular}{lll}
@@ -635,8 +603,8 @@ under the non-injective projection~$\Pi$
       None derived (monopoles open) &
       Chosen domain of base \\
       Orientation of $\pi_1$ &
-      Parity violation &
-      Projective chirality \\
+      Physical P/CP reading open &
+      Defined rate asymmetry \\
       \bottomrule
     \end{tabular}
   \end{center}
@@ -646,15 +614,16 @@ under the non-injective projection~$\Pi$
   charge reading of the winding and the monopole row record computations
   without a derived physical consequence:
   the admissible homotopy groups of the projected fiber and the
-  orientation that the projection selects among their generators.
+  orientation that a proposed rate model might favor among their generators.
 
   Spectral admissibility (the O-series~\cite{Beau2026a7,Beau2026a11})
   does not change the topology of~$\Ceff$;
-  it selects which topological sectors are dynamically realised
-  and determines their mass hierarchy.
+  it compares effective modal windows and capacity observables on supplied carriers.
+  It supplies no chirality-selection rate in this paper.
   The topological and spectral layers are complementary:
   the first classifies \emph{what} invariants exist,
-  the second determines \emph{how} they organise into a spectrum.
+  the second studies their spectra on specified supplied carriers; physical identifications
+  require their own hypotheses.
 
   \section{What is Proved and What is Open}
   \label{sec:status}
@@ -671,10 +640,10 @@ under the non-injective projection~$\Pi$
       Proved &
       Prop.~\ref{prop:homotopy} \\
       Projective chirality ($\Gamma(Q) \neq \Gamma(-Q)$) &
-      Established (framework) &
+      Defined; physical action open &
       Def.~\ref{def:chirality} \\
-      Spinorial selection &
-      Proved (spectral programme) &~\cite{Beau2026a1} \\
+      Modal spin-sector comparison &
+      Scoped finite-graph result &~\cite{Beau2026a1} \\
       \midrule
       Winding as emergent electric charge &
       Open &
@@ -712,14 +681,13 @@ under the non-injective projection~$\Pi$
   discs, the base is a topological annulus with $\pi_2 = 0$; this
   computation does not exclude magnetic monopoles, whose absence remains
   open.
-  Projective chirality provides a structural interpretation of parity
-  violation, arising from the orientation dependence of admissibility
-  under non-injective projection.
+  Projective chirality is a defined rate asymmetry whose occurrence and physical P/CP
+  interpretation require additional data.
+  Neither the central spinorial sign nor non-injectivity derives weak handedness.
 
   The fiber winding and parity violation are read under a single
   structural principle, as an interpretation: the effective physics is governed by the admissible homotopy
-  classes of the projected fiber and the orientation selected by the
-  projection.
+  classes of the supplied fiber model, with any orientation bias requiring a separate rate model.
 
   The open problems are well-posed:
   (i)~deriving a relation between the internal fiber and an electromagnetic
@@ -728,18 +696,17 @@ under the non-injective projection~$\Pi$
   (ii)~deriving the admissible base from the projection structure, and
   determining whether $\pi_2$ of the Hopf base bears on magnetic defects at
   all;
-  (iii)~deriving the maximal ($V{-}A$) chirality from the spectral
-  admissibility hierarchy;
+  (iii)~constructing the physical symmetry actions and a mechanism for a chiral rate law,
+  including its possible identification with maximal $V{-}A$;
   (iv)~identifying the weak-interaction sectors within the Weil-block
   decomposition of the spectral programme.
 
   This paper establishes a topological layer of the Cosmochrony
   framework, complementary to the dynamical analysis
   of~\cite{Beau2026e} and the spectral analysis of the O-series.
-  The three layers together provide a classification (topological),
-  a mechanism (dynamical), and a quantification (spectral) of
-  the physical observables emerging from constrained
-  non-injective projection.
+  The layers supply a topological classification, interpretive response models and scoped
+  spectral computations.
+  Their identification with physical charges and chiral observables remains a separate open problem.
 
   \bibliographystyle{plain}
       \bibliography{cosmochrony-bibliography}

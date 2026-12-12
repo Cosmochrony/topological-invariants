@@ -4,5 +4,5 @@
   "main_tex": "tex/TopologicalInvariants.tex",
   "zenodo_id": 19282962,
   "doi": "10.5281/zenodo.19282962",
-  "notes": "Version 1.3 rewrites the spinorial-selection paragraph: the one-mode admissibility analysis is cited as favouring spinorial representations, and spectral capacity as not selecting the groups of the chain Q8 ⊂ 2I ⊂ SU(2) (SpectralCapacity 3.0)."
+  "notes": "Version 1.4 distinguishes internal winding reversal, a defined rate asymmetry and physical C/P/CP actions. The central SU(2) sign does not distinguish Lorentz Weyl chirality; scoped modal window comparisons supply no weak-current selection mechanism. The physical rate law and V-A identification remain open. The previously scoped winding, Hopf and monopole results are unchanged."
 }
