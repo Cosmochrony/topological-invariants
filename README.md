@@ -156,13 +156,9 @@ This distinction is explicit throughout the paper.
 
 This work is a **structural clarification** of fundamental phenomena.
 
-It shows that:
-
-- the fibre winding
-- parity violation
-
-are read as consequences of a single topological structure,
-and it delimits what topology alone does not give for magnetic monopoles.
+It classifies fibre winding under explicit configuration-space hypotheses and distinguishes it from a
+possible orientation dependence of supplied rates.
+A physical parity-violation mechanism is open, as are the charge dictionary and magnetic-monopole exclusion.
 
 # Structural Role in the Programme
 
@@ -189,7 +185,8 @@ The central conceptual outcome is:
 
 Instead:
 
-👉 both are read from admissible topology under projection; the charge and monopole questions stay open
+The winding classification is internal topology; physical charge, monopole exclusion and a parity-violation
+mechanism require additional constructions.
 
 # Outcome
 
