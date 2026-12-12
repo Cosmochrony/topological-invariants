@@ -30,13 +30,12 @@ The paper establishes two topological results and records two open questions:
 - **$\pi_2 = 0$ on a chosen domain** of the Hopf base, with two disjoint discs removed;
   this does **not** exclude magnetic monopoles, whose absence remains open
 
-- **Parity violation** arises from a structural mechanism of  
-  **projective chirality**
+- **Projective chirality** is a defined rate asymmetry; its physical P/CP identification is open
 
 The fibre winding and parity violation are read, as an interpretation, under a single principle:
 
-> admissibility under non-injective projection determines both
-> the available topological invariants and their orientation.
+> topology classifies the supplied configuration space; a physical orientation bias
+> additionally requires a specified rate model and symmetry action.
 
 # Main Structural Results
 
@@ -98,17 +97,16 @@ monopoles is therefore open.
 
 ## 3. Projective chirality and parity violation
 
-The non-injective projection introduces an orientation dependence:
+For a supplied rate assignment, an orientation asymmetry can be defined by:
 
 $$
 \Gamma(Q) \neq \Gamma(-Q)
 $$
 
-This defines **projective chirality**, which:
-
-- breaks parity structurally
-- selects one orientation of winding invariants
-- provides a mechanism for the observed V−A asymmetry
+This defines **projective chirality**, but does not derive its occurrence. Non-injectivity alone
+permits equal rates. The physical C, P and CP actions, the rate mechanism and a weak-current
+identification remain open. The central sign of SU(2) is the same in both Lorentz Weyl sectors;
+it cannot select left versus right handedness. Finite spectral windows do not supply that selection.
 
 # Topological vs Standard Framework
 
@@ -141,7 +139,7 @@ What is rigorously established:
 - $\pi_1(S^1) \cong \mathbb{Z}$ → an integer fibre winding, in a fixed fibre or over a trivialising domain (on the
   supplied fibre identification)
 - $\pi_2 = 0$ on the chosen domain of the base, without a derived physical consequence
-- projective chirality as a structural mechanism
+- projective chirality as a definition, with physical interpretation open
 
 What remains open:
 
@@ -149,7 +147,7 @@ What remains open:
 - absence of magnetic monopoles
 - derivation of the admissible base from the projection structure, and extension of
   $\pi_2(C_{\mathrm{eff}}) = 0$ to the full configuration space
-- derivation of maximal chirality (strict V−A)
+- physical symmetry actions, a chiral rate mechanism and the V−A identification
 - identification of weak-interaction sectors within Weil blocks
 
 This distinction is explicit throughout the paper.
@@ -158,13 +156,9 @@ This distinction is explicit throughout the paper.
 
 This work is a **structural clarification** of fundamental phenomena.
 
-It shows that:
-
-- the fibre winding
-- parity violation
-
-are read as consequences of a single topological structure,
-and it delimits what topology alone does not give for magnetic monopoles.
+It classifies fibre winding under explicit configuration-space hypotheses and distinguishes it from a
+possible orientation dependence of supplied rates.
+A physical parity-violation mechanism is open, as are the charge dictionary and magnetic-monopole exclusion.
 
 # Structural Role in the Programme
 
@@ -185,13 +179,14 @@ Together they provide:
 
 The central conceptual outcome is:
 
-- parity violation is **not an external symmetry breaking**
+- a physical parity-violation mechanism is **not derived** from the internal winding or non-injectivity
 - the fibre carrying the integer winding is the fibre of the unit monopole bundle over the internal base, whose class
   makes every fibre winding contractible in the whole fibre
 
 Instead:
 
-👉 both are read from admissible topology under projection; the charge and monopole questions stay open
+The winding classification is internal topology; physical charge, monopole exclusion and a parity-violation
+mechanism require additional constructions.
 
 # Outcome
 
